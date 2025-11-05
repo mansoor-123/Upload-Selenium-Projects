@@ -1,0 +1,295 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>2/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Aug 04 19:19:44 IST 2021</td>
+</tr>
+<tr><td>Total time:</td><td>57 seconds (57649 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCase.TC002_CreateAccount.CreateAccountTest()'><b>CreateAccountTest</b><br>Test class: testCase.TC002_CreateAccount<br>Parameters: TestUser, tester@123, true, Open New Account, SAVINGS<br/>
+<a href="#Output-439225687" onClick='toggleBox("Output-439225687", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-439225687" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-439225687">
+Trying to find Element By : By.xpath: //div[@id='headerPanel']<br/>
+Found Element By : By.xpath: //div[@id='headerPanel']<br/>
+Trying to find Element By : By.xpath: //div[@id='headerPanel']<br/>
+Found Element By : By.xpath: //div[@id='headerPanel']<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+Trying to find Element By : By.xpath: //input[@name='password']<br/>
+Found Element By : By.xpath: //input[@name='password']<br/>
+Trying to find Element By : By.xpath: //input[@name='password']<br/>
+Found Element By : By.xpath: //input[@name='password']<br/>
+Trying to find Element By : By.xpath: //input[@name='password']<br/>
+Found Element By : By.xpath: //input[@name='password']<br/>
+Trying to find Element By : By.xpath: //input[@type='submit']<br/>
+Found Element By : By.xpath: //input[@type='submit']<br/>
+Trying to find Element By : By.xpath: //input[@type='submit']<br/>
+Found Element By : By.xpath: //input[@type='submit']<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //input[@type='submit']]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //input[@type='submit']]<br/>
+Trying to find Element By : By.xpath: //*[@class='smallText']<br/>
+Found Element By : By.xpath: //*[@class='smallText']<br/>
+Trying to find Element By : By.xpath: //*[@class='smallText']<br/>
+Found Element By : By.xpath: //*[@class='smallText']<br/>
+Trying to find Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Found Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Trying to find Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Found Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //div[@id='leftPanel']//li]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //div[@id='leftPanel']//li]<br/>
+Trying to find Element By : By.xpath: //h1[@class='title']<br/>
+Found Element By : By.xpath: //h1[@class='title']<br/>
+Trying to find Element By : By.xpath: //h1[@class='title']<br/>
+Found Element By : By.xpath: //h1[@class='title']<br/>
+Trying to find Element By : By.xpath: //select[@id='type']<br/>
+Found Element By : By.xpath: //select[@id='type']<br/>
+Trying to find Element By : By.xpath: //select[@id='type']<br/>
+Found Element By : By.xpath: //select[@id='type']<br/>
+Trying to find Element By : By.xpath: //select[@id='type']<br/>
+Found Element By : By.xpath: //select[@id='type']<br/>
+Trying to find Element By : By.xpath: //select[@id='type']<br/>
+Found Element By : By.xpath: //select[@id='type']<br/>
+Trying to find Element By : By.xpath: .//option[normalize-space(.) = "SAVINGS"]<br/>
+Found Element By : By.xpath: .//option[normalize-space(.) = "SAVINGS"]<br/>
+Trying to click on: [[[[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //select[@id='type']]] -> xpath: .//option[normalize-space(.) = "SAVINGS"]]<br/>
+Clicked on: [[[[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //select[@id='type']]] -> xpath: .//option[normalize-space(.) = "SAVINGS"]]<br/>
+Trying to find Element By : By.xpath: //input[@value='Open New Account']<br/>
+Found Element By : By.xpath: //input[@value='Open New Account']<br/>
+Trying to find Element By : By.xpath: //input[@value='Open New Account']<br/>
+Found Element By : By.xpath: //input[@value='Open New Account']<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //input[@value='Open New Account']]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //input[@value='Open New Account']]<br/>
+Trying to find Element By : By.xpath: //h1[contains(text(),'Account Opened!')]<br/>
+Found Element By : By.xpath: //h1[contains(text(),'Account Opened!')]<br/>
+Trying to find Element By : By.xpath: //h1[contains(text(),'Account Opened!')]<br/>
+Found Element By : By.xpath: //h1[contains(text(),'Account Opened!')]<br/>
+Trying to find Element By : By.xpath: //a[@id='newAccountId']<br/>
+Found Element By : By.xpath: //a[@id='newAccountId']<br/>
+Trying to find Element By : By.xpath: //a[@id='newAccountId']<br/>
+Found Element By : By.xpath: //a[@id='newAccountId']<br/>
+Trying to find Element By : By.xpath: //a[@id='newAccountId']<br/>
+Found Element By : By.xpath: //a[@id='newAccountId']<br/>
+Trying to find Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Found Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Trying to find Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Found Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //div[@id='leftPanel']//li]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //div[@id='leftPanel']//li]<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+</div>
+</td>
+<td></td>
+<td>22</td>
+<td>testCase.TC002_CreateAccount@7fbdb894</td></tr>
+<tr>
+<td title='testCase.TC001_RegisterUser.RegisterUserTest()'><b>RegisterUserTest</b><br>Test class: testCase.TC001_RegisterUser<br>Parameters: TestUser, tester@123, true, , <br/>
+<a href="#Output-1335520301" onClick='toggleBox("Output-1335520301", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1335520301" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1335520301">
+Trying to find Element By : By.xpath: //div[@id='headerPanel']<br/>
+Found Element By : By.xpath: //div[@id='headerPanel']<br/>
+Trying to find Element By : By.xpath: //div[@id='headerPanel']<br/>
+Found Element By : By.xpath: //div[@id='headerPanel']<br/>
+Trying to find Element By : By.xpath: //a[contains(text(),'Admin Page')]<br/>
+Found Element By : By.xpath: //a[contains(text(),'Admin Page')]<br/>
+Trying to find Element By : By.xpath: //a[contains(text(),'Admin Page')]<br/>
+Found Element By : By.xpath: //a[contains(text(),'Admin Page')]<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //a[contains(text(),'Admin Page')]]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //a[contains(text(),'Admin Page')]]<br/>
+Trying to find Element By : By.xpath: //h1[contains(text(),'Administration')]<br/>
+Found Element By : By.xpath: //h1[contains(text(),'Administration')]<br/>
+Trying to find Element By : By.xpath: //h1[contains(text(),'Administration')]<br/>
+Found Element By : By.xpath: //h1[contains(text(),'Administration')]<br/>
+Trying to find Element By : By.xpath: //button[contains(text(),'Clean')]<br/>
+Found Element By : By.xpath: //button[contains(text(),'Clean')]<br/>
+Trying to find Element By : By.xpath: //button[contains(text(),'Clean')]<br/>
+Found Element By : By.xpath: //button[contains(text(),'Clean')]<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //button[contains(text(),'Clean')]]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //button[contains(text(),'Clean')]]<br/>
+Trying to find Element By : By.xpath: //b[contains(text(),'Database Cleaned')]<br/>
+Found Element By : By.xpath: //b[contains(text(),'Database Cleaned')]<br/>
+Trying to find Element By : By.xpath: //b[contains(text(),'Database Cleaned')]<br/>
+Found Element By : By.xpath: //b[contains(text(),'Database Cleaned')]<br/>
+Trying to find Element By : By.xpath: //a[contains(text(),'Register')]<br/>
+Found Element By : By.xpath: //a[contains(text(),'Register')]<br/>
+Trying to find Element By : By.xpath: //a[contains(text(),'Register')]<br/>
+Found Element By : By.xpath: //a[contains(text(),'Register')]<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //a[contains(text(),'Register')]]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //a[contains(text(),'Register')]]<br/>
+Trying to find Element By : By.xpath: //h1[contains(text(),'Signing up is easy!')]<br/>
+Found Element By : By.xpath: //h1[contains(text(),'Signing up is easy!')]<br/>
+Trying to find Element By : By.xpath: //h1[contains(text(),'Signing up is easy!')]<br/>
+Found Element By : By.xpath: //h1[contains(text(),'Signing up is easy!')]<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.firstName']<br/>
+Found Element By : By.xpath: //input[@id='customer.firstName']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.firstName']<br/>
+Found Element By : By.xpath: //input[@id='customer.firstName']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.firstName']<br/>
+Found Element By : By.xpath: //input[@id='customer.firstName']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.lastName']<br/>
+Found Element By : By.xpath: //input[@id='customer.lastName']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.lastName']<br/>
+Found Element By : By.xpath: //input[@id='customer.lastName']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.lastName']<br/>
+Found Element By : By.xpath: //input[@id='customer.lastName']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.street']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.street']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.street']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.street']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.street']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.street']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.city']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.city']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.city']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.city']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.city']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.city']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.state']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.state']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.state']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.state']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.state']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.state']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.zipCode']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.zipCode']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.zipCode']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.zipCode']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.address.zipCode']<br/>
+Found Element By : By.xpath: //input[@id='customer.address.zipCode']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.phoneNumber']<br/>
+Found Element By : By.xpath: //input[@id='customer.phoneNumber']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.phoneNumber']<br/>
+Found Element By : By.xpath: //input[@id='customer.phoneNumber']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.phoneNumber']<br/>
+Found Element By : By.xpath: //input[@id='customer.phoneNumber']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.ssn']<br/>
+Found Element By : By.xpath: //input[@id='customer.ssn']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.ssn']<br/>
+Found Element By : By.xpath: //input[@id='customer.ssn']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.ssn']<br/>
+Found Element By : By.xpath: //input[@id='customer.ssn']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.username']<br/>
+Found Element By : By.xpath: //input[@id='customer.username']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.username']<br/>
+Found Element By : By.xpath: //input[@id='customer.username']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.username']<br/>
+Found Element By : By.xpath: //input[@id='customer.username']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.password']<br/>
+Found Element By : By.xpath: //input[@id='customer.password']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.password']<br/>
+Found Element By : By.xpath: //input[@id='customer.password']<br/>
+Trying to find Element By : By.xpath: //input[@id='customer.password']<br/>
+Found Element By : By.xpath: //input[@id='customer.password']<br/>
+Trying to find Element By : By.xpath: //input[@id='repeatedPassword']<br/>
+Found Element By : By.xpath: //input[@id='repeatedPassword']<br/>
+Trying to find Element By : By.xpath: //input[@id='repeatedPassword']<br/>
+Found Element By : By.xpath: //input[@id='repeatedPassword']<br/>
+Trying to find Element By : By.xpath: //input[@id='repeatedPassword']<br/>
+Found Element By : By.xpath: //input[@id='repeatedPassword']<br/>
+Trying to find Element By : By.xpath: //input[@value='Register']<br/>
+Found Element By : By.xpath: //input[@value='Register']<br/>
+Trying to find Element By : By.xpath: //input[@value='Register']<br/>
+Found Element By : By.xpath: //input[@value='Register']<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //input[@value='Register']]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //input[@value='Register']]<br/>
+Trying to find Element By : By.xpath: //h1[@class='title']<br/>
+Found Element By : By.xpath: //h1[@class='title']<br/>
+Trying to find Element By : By.xpath: //h1[@class='title']<br/>
+Found Element By : By.xpath: //h1[@class='title']<br/>
+Trying to find Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Found Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Trying to find Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Found Element By : By.xpath: //div[@id='leftPanel']//li<br/>
+Trying to click on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //div[@id='leftPanel']//li]<br/>
+Clicked on: [[ChromeDriver: chrome on WINDOWS (d07890d1a0cd3a35632d54d8e5016ef0)] -> xpath: //div[@id='leftPanel']//li]<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+Trying to find Element By : By.xpath: //input[@name='username']<br/>
+Found Element By : By.xpath: //input[@name='username']<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>testCase.TC001_RegisterUser@4e423aa2</td></tr>
+</table><p>
+</body>
+</html>
